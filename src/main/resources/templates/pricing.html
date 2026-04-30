@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html xmlns:th="http://www.thymeleaf.org" th:replace="~{fragments/layout :: layout(~{::title}, ~{::main})}">
+<head><title>Pricing</title></head>
+<body>
+<main>
+    <section class="page-hero">
+        <div class="container">
+            <h1>Simple, Transparent <span class="gradient-text">Pricing</span></h1>
+            <p>Choose the plan that fits your business. Upgrade or downgrade anytime.</p>
+        </div>
+    </section>
+
+    <section class="pricing-page">
+        <div class="container">
+            <div class="pricing-toggle">
+                <span class="toggle-label active">Monthly</span>
+                <label class="toggle-switch">
+                    <input type="checkbox" id="billingToggle">
+                    <span class="toggle-slider"></span>
+                </label>
+                <span class="toggle-label">Annual <span class="save-badge">Save 20%</span></span>
+            </div>
+            <div class="pricing-grid pricing-page-grid" th:if="${services != null}">
+                <div class="pricing-card" th:each="service : ${services}" th:classappend="${service.popular} ? 'popular' : ''">
+                    <div class="pricing-badge" th:if="${service.popular}">Most Popular</div>
+                    <h3 th:text="${service.name}">Plan</h3>
+                    <div class="pricing-price">
+                        <span class="currency">$</span>
+                        <span class="amount" th:text="${service.price}" th:data-annual="${service.price.multiply(T(java.math.BigDecimal).valueOf(0.8))}">0</span>
+                        <span class="period">/mo</span>
+                    </div>
+                    <p class="pricing-desc" th:text="${service.description}">Description</p>
+                    <ul class="pricing-features">
+                        <li th:each="feature : ${#strings.arraySplit(service.features, ',')}" th:text="${feature}">Feature</li>
+                    </ul>
+                    <a th:href="@{/register}" class="btn btn-lg" th:classappend="${service.popular} ? 'btn-primary' : 'btn-outline'">Get Started</a>
+                </div>
+            </div>
+            <div class="pricing-guarantee">
+                <div class="guarantee-card">
+                    <span class="guarantee-icon">🛡️</span>
+                    <h4>30-Day Money-Back Guarantee</h4>
+                    <p>Not satisfied? Get a full refund within 30 days. No questions asked.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="pricing-faq">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-tag">Pricing FAQ</span>
+                <h2 class="section-title">Pricing <span class="gradient-text">Questions</span></h2>
+            </div>
+            <div class="faq-accordion">
+                <div class="faq-item">
+                    <button class="faq-question" onclick="toggleFaq(this)">
+                        <span>Can I switch plans later?</span>
+                        <span class="faq-icon">+</span>
+                    </button>
+                    <div class="faq-answer"><p>Yes! You can upgrade or downgrade your plan at any time. Changes take effect immediately, and we'll prorate any difference.</p></div>
+                </div>
+                <div class="faq-item">
+                    <button class="faq-question" onclick="toggleFaq(this)">
+                        <span>Is there a free trial?</span>
+                        <span class="faq-icon">+</span>
+                    </button>
+                    <div class="faq-answer"><p>Yes, every plan includes a 14-day free trial. No credit card required to start. Upgrade only when you're ready.</p></div>
+                </div>
+                <div class="faq-item">
+                    <button class="faq-question" onclick="toggleFaq(this)">
+                        <span>What payment methods do you accept?</span>
+                        <span class="faq-icon">+</span>
+                    </button>
+                    <div class="faq-answer"><p>We accept all major credit cards (Visa, MasterCard, Amex), PayPal, and bank transfers for annual plans.</p></div>
+                </div>
+            </div>
+        </div>
+    </section>
+</main>
+</body>
+</html>

@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html xmlns:th="http://www.thymeleaf.org" th:replace="~{fragments/layout :: layout(~{::title}, ~{::main})}">
+<head><title>FAQ</title></head>
+<body>
+<main>
+    <section class="page-hero">
+        <div class="container">
+            <h1>Frequently Asked <span class="gradient-text">Questions</span></h1>
+            <p>Find answers to common questions about LeadsGuru</p>
+        </div>
+    </section>
+
+    <section class="faq-page">
+        <div class="container">
+            <div class="faq-categories" th:if="${categories != null}">
+                <button class="faq-cat-btn active" onclick="filterFaq('all')">All</button>
+                <button class="faq-cat-btn" th:each="cat : ${categories}" th:text="${cat}" th:onclick="|filterFaq('${cat}')|">Category</button>
+            </div>
+            <div class="faq-accordion faq-page-accordion" th:if="${faqs != null}">
+                <div class="faq-item" th:each="faq : ${faqs}" th:data-category="${faq.category}">
+                    <button class="faq-question" onclick="toggleFaq(this)">
+                        <span th:text="${faq.question}">Question</span>
+                        <span class="faq-icon">+</span>
+                    </button>
+                    <div class="faq-answer">
+                        <p th:text="${faq.answer}">Answer</p>
+                    </div>
+                </div>
+            </div>
+            <div class="faq-contact">
+                <p>Still have questions?</p>
+                <a href="/contact" class="btn btn-primary">Contact Support</a>
+            </div>
+        </div>
+    </section>
+</main>
+</body>
+</html>

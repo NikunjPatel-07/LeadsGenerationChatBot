@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html xmlns:th="http://www.thymeleaf.org" th:replace="~{fragments/layout :: layout(~{::title}, ~{::main})}">
+<head><title>Register</title></head>
+<body>
+<main>
+    <section class="auth-section">
+        <div class="auth-container">
+            <div class="auth-card">
+                <div class="auth-header">
+                    <span class="auth-icon">🚀</span>
+                    <h2>Create Your Account</h2>
+                    <p>Start your 14-day free trial today</p>
+                </div>
+                <form class="auth-form" id="registerForm">
+                    <div class="form-group">
+                        <label for="regName">Full Name</label>
+                        <input type="text" id="regName" name="fullName" required placeholder="John Doe">
+                    </div>
+                    <div class="form-group">
+                        <label for="regEmail">Email</label>
+                        <input type="email" id="regEmail" name="email" required placeholder="you@example.com">
+                    </div>
+                    <div class="form-group">
+                        <label for="regPhone">Phone (optional)</label>
+                        <input type="tel" id="regPhone" name="phone" placeholder="+1 (555) 000-0000">
+                    </div>
+                    <div class="form-group">
+                        <label for="regCompany">Company (optional)</label>
+                        <input type="text" id="regCompany" name="company" placeholder="Your company">
+                    </div>
+                    <div class="form-group">
+                        <label for="regPassword">Password</label>
+                        <input type="password" id="regPassword" name="password" required placeholder="Min. 8 characters" minlength="8">
+                    </div>
+                    <div class="form-group">
+                        <label class="checkbox-label">
+                            <input type="checkbox" name="terms" required>
+                            <span>I agree to the <a href="#">Terms of Service</a> and <a href="#">Privacy Policy</a></span>
+                        </label>
+                    </div>
+                    <button type="submit" class="btn btn-primary btn-lg btn-full">Create Free Account</button>
+                </form>
+                <p class="auth-footer">Already have an account? <a href="/login">Sign in</a></p>
+            </div>
+        </div>
+    </section>
+</main>
+</body>
+</html>

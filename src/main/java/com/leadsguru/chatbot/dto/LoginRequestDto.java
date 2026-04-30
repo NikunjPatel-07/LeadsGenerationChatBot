@@ -1,0 +1,19 @@
+package com.leadsguru.chatbot.dto;
+
+import jakarta.validation.constraints.Email;
+import jakarta.validation.constraints.NotBlank;
+import lombok.*;
+
+@Data
+@NoArgsConstructor
+@AllArgsConstructor
+@Builder
+public class LoginRequestDto {
+
+    @NotBlank(message = "Email is required")
+    @Email(message = "Valid email required")
+    private String email;
+
+    @NotBlank(message = "Password is required")
+    private String password;
+}

@@ -1,0 +1,310 @@
+<!DOCTYPE html>
+<html xmlns:th="http://www.thymeleaf.org" th:replace="~{fragments/layout :: layout(~{::title}, ~{::main})}">
+<head><title>Home</title></head>
+<body>
+<main>
+    <!-- Hero Section -->
+    <section class="hero">
+        <div class="hero-container">
+            <div class="hero-content">
+                <div class="hero-badge">
+                    <span class="badge-icon">✨</span>
+                    <span>Trusted by 10,000+ Entrepreneurs</span>
+                </div>
+                <h1 class="hero-title">
+                    Build Your Online Empire with
+                    <span class="gradient-text">AI-Powered</span>
+                    Business Growth
+                </h1>
+                <p class="hero-subtitle">
+                    Stop chasing leads. Start attracting them. LeadsGuru combines cutting-edge AI with proven marketing strategies to help you generate qualified leads, build high-converting funnels, and create passive income streams on autopilot.
+                </p>
+                <div class="hero-cta">
+                    <a href="/register" class="btn btn-primary btn-lg">
+                        Start Free Trial
+                        <span class="btn-arrow">→</span>
+                    </a>
+                    <a href="/services" class="btn btn-outline btn-lg">
+                        Explore Services
+                    </a>
+                </div>
+                <div class="hero-stats">
+                    <div class="stat">
+                        <span class="stat-number">10K+</span>
+                        <span class="stat-label">Active Users</span>
+                    </div>
+                    <div class="stat">
+                        <span class="stat-number">$2.4M</span>
+                        <span class="stat-label">Affiliate Payouts</span>
+                    </div>
+                    <div class="stat">
+                        <span class="stat-number">340%</span>
+                        <span class="stat-label">Avg. ROI</span>
+                    </div>
+                    <div class="stat">
+                        <span class="stat-number">4.9★</span>
+                        <span class="stat-label">User Rating</span>
+                    </div>
+                </div>
+            </div>
+            <div class="hero-visual">
+                <div class="hero-card">
+                    <div class="card-header">
+                        <div class="card-dots">
+                            <span></span><span></span><span></span>
+                        </div>
+                        <span class="card-title">Leads Dashboard</span>
+                    </div>
+                    <div class="card-body">
+                        <div class="metric-row">
+                            <div class="metric">
+                                <span class="metric-label">New Leads Today</span>
+                                <span class="metric-value">+247</span>
+                                <span class="metric-change positive">+18%</span>
+                            </div>
+                            <div class="metric">
+                                <span class="metric-label">Conversion Rate</span>
+                                <span class="metric-value">7.8%</span>
+                                <span class="metric-change positive">+2.3%</span>
+                            </div>
+                        </div>
+                        <div class="chart-placeholder">
+                            <svg viewBox="0 0 300 80" class="chart-line">
+                                <polyline fill="none" stroke="url(#gradient)" stroke-width="2.5" points="0,60 30,50 60,55 90,35 120,40 150,25 180,30 210,15 240,20 270,5 300,10"/>
+                                <defs>
+                                    <linearGradient id="gradient" x1="0%" y1="0%" x2="100%" y2="0%">
+                                        <stop offset="0%" style="stop-color:#6366f1"/>
+                                        <stop offset="100%" style="stop-color:#a855f7"/>
+                                    </linearGradient>
+                                </defs>
+                            </svg>
+                        </div>
+                        <div class="ai-badge">
+                            <span class="ai-pulse"></span>
+                            <span>AI Optimizing Funnel Performance</span>
+                        </div>
+                    </div>
+                </div>
+                <div class="floating-elements">
+                    <div class="float-card float-1">
+                        <span>🎯</span>
+                        <span>Lead Captured!</span>
+                    </div>
+                    <div class="float-card float-2">
+                        <span>💰</span>
+                        <span>+$47 Commission</span>
+                    </div>
+                    <div class="float-card float-3">
+                        <span>📈</span>
+                        <span>Funnel Converting</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+        <div class="hero-bg">
+            <div class="gradient-orb orb-1"></div>
+            <div class="gradient-orb orb-2"></div>
+            <div class="gradient-orb orb-3"></div>
+        </div>
+    </section>
+
+    <!-- Trust Badges -->
+    <section class="trust-section">
+        <div class="container">
+            <p class="trust-label">Trusted by industry leaders</p>
+            <div class="trust-logos">
+                <span class="trust-logo">Shopify</span>
+                <span class="trust-logo">Stripe</span>
+                <span class="trust-logo">HubSpot</span>
+                <span class="trust-logo">Mailchimp</span>
+                <span class="trust-logo">Zapier</span>
+                <span class="trust-logo">Calendly</span>
+            </div>
+        </div>
+    </section>
+
+    <!-- Features Section -->
+    <section class="features-section" id="features">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-tag">Why LeadsGuru</span>
+                <h2 class="section-title">Everything You Need to <span class="gradient-text">Scale Your Business</span></h2>
+                <p class="section-subtitle">Powerful tools designed for modern entrepreneurs who want results without the complexity.</p>
+            </div>
+            <div class="features-grid">
+                <div class="feature-card">
+                    <div class="feature-icon">🎯</div>
+                    <h3>AI Lead Generation</h3>
+                    <p>Our intelligent algorithms identify and attract your ideal customers 24/7. Stop wasting time on cold outreach.</p>
+                    <a href="/services" class="feature-link">Learn more →</a>
+                </div>
+                <div class="feature-card">
+                    <div class="feature-icon">🔄</div>
+                    <h3>High-Converting Funnels</h3>
+                    <p>Build, test, and optimize sales funnels with our drag-and-drop builder. Pre-built templates for every industry.</p>
+                    <a href="/services" class="feature-link">Learn more →</a>
+                </div>
+                <div class="feature-card">
+                    <div class="feature-icon">🤖</div>
+                    <h3>Smart AI Chatbot</h3>
+                    <p>Engage visitors, answer questions, and convert browsers into buyers with our always-on AI assistant.</p>
+                    <a href="/services" class="feature-link">Learn more →</a>
+                </div>
+                <div class="feature-card">
+                    <div class="feature-icon">💰</div>
+                    <h3>Affiliate Program</h3>
+                    <p>Earn 40% recurring commissions. Our top affiliates make $10K+/month promoting tools they actually use.</p>
+                    <a href="/affiliate" class="feature-link">Learn more →</a>
+                </div>
+                <div class="feature-card">
+                    <div class="feature-icon">📊</div>
+                    <h3>Real-Time Analytics</h3>
+                    <p>Track every metric that matters. Understand your audience, optimize campaigns, and maximize ROI.</p>
+                    <a href="/services" class="feature-link">Learn more →</a>
+                </div>
+                <div class="feature-card">
+                    <div class="feature-icon">⚡</div>
+                    <h3>Automation Workflows</h3>
+                    <p>Set up once, profit forever. Automate follow-ups, nurture sequences, and sales processes on autopilot.</p>
+                    <a href="/services" class="feature-link">Learn more →</a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- How It Works -->
+    <section class="how-it-works">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-tag">Simple Process</span>
+                <h2 class="section-title">From Zero to <span class="gradient-text">Business Hero</span> in 3 Steps</h2>
+            </div>
+            <div class="steps-grid">
+                <div class="step-card">
+                    <div class="step-number">01</div>
+                    <div class="step-icon">🚀</div>
+                    <h3>Sign Up & Setup</h3>
+                    <p>Create your account in 60 seconds. Choose your plan, connect your domain, and import your existing contacts.</p>
+                </div>
+                <div class="step-card">
+                    <div class="step-number">02</div>
+                    <div class="step-icon">🛠️</div>
+                    <h3>Build Your Funnel</h3>
+                    <p>Use our AI-powered funnel builder with 50+ templates. Customize everything with drag-and-drop simplicity.</p>
+                </div>
+                <div class="step-card">
+                    <div class="step-number">03</div>
+                    <div class="step-icon">💵</div>
+                    <h3>Scale & Profit</h3>
+                    <p>Watch leads flow in automatically. Optimize with AI insights, scale winning campaigns, and grow your revenue.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Pricing Preview -->
+    <section class="pricing-preview">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-tag">Pricing</span>
+                <h2 class="section-title">Choose Your <span class="gradient-text">Growth Plan</span></h2>
+                <p class="section-subtitle">Start free, upgrade when ready. No credit card required for trial.</p>
+            </div>
+            <div class="pricing-grid" th:if="${services != null}">
+                <div class="pricing-card" th:each="service : ${services}" th:classappend="${service.popular} ? 'popular' : ''">
+                    <div class="pricing-badge" th:if="${service.popular}">Most Popular</div>
+                    <h3 th:text="${service.name}">Plan</h3>
+                    <div class="pricing-price">
+                        <span class="currency">$</span>
+                        <span class="amount" th:text="${service.price}">0</span>
+                        <span class="period">/mo</span>
+                    </div>
+                    <p class="pricing-desc" th:text="${service.description}">Description</p>
+                    <ul class="pricing-features">
+                        <li th:each="feature : ${#strings.arraySplit(service.features, ',')}" th:text="${feature}">Feature</li>
+                    </ul>
+                    <a th:href="@{/register}" class="btn" th:classappend="${service.popular} ? 'btn-primary' : 'btn-outline'">Get Started</a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Testimonials -->
+    <section class="testimonials-section">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-tag">Success Stories</span>
+                <h2 class="section-title">Real People, <span class="gradient-text">Real Results</span></h2>
+            </div>
+            <div class="testimonials-grid" th:if="${testimonials != null}">
+                <div class="testimonial-card" th:each="t : ${testimonials}">
+                    <div class="testimonial-stars">
+                        <span th:each="i : ${#numbers.sequence(1, t.rating)}">★</span>
+                    </div>
+                    <p class="testimonial-text" th:text="${t.content}">Testimonial</p>
+                    <div class="testimonial-author">
+                        <div class="author-avatar" th:text="${#strings.substring(t.name,0,1)}">A</div>
+                        <div class="author-info">
+                            <span class="author-name" th:text="${t.name}">Name</span>
+                            <span class="author-title" th:text="${t.title} + ' at ' + ${t.company}">Title</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- FAQ Preview -->
+    <section class="faq-preview">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-tag">Got Questions?</span>
+                <h2 class="section-title">Frequently Asked <span class="gradient-text">Questions</span></h2>
+            </div>
+            <div class="faq-accordion" th:if="${faqs != null}">
+                <div class="faq-item" th:each="faq, iter : ${faqs}" th:if="${iter.index < 5}">
+                    <button class="faq-question" th:onclick="|toggleFaq(this)|">
+                        <span th:text="${faq.question}">Question</span>
+                        <span class="faq-icon">+</span>
+                    </button>
+                    <div class="faq-answer">
+                        <p th:text="${faq.answer}">Answer</p>
+                    </div>
+                </div>
+            </div>
+            <div class="faq-cta">
+                <a href="/faq" class="btn btn-outline">View All FAQs</a>
+            </div>
+        </div>
+    </section>
+
+    <!-- CTA Section -->
+    <section class="cta-section">
+        <div class="container">
+            <div class="cta-card">
+                <div class="cta-content">
+                    <h2>Ready to Transform Your Business?</h2>
+                    <p>Join 10,000+ entrepreneurs who are already using LeadsGuru to grow their online income. Start your free 14-day trial today — no credit card required.</p>
+                    <div class="cta-buttons">
+                        <a href="/register" class="btn btn-white btn-lg">Start Free Trial</a>
+                        <a href="/contact" class="btn btn-outline-white btn-lg">Talk to Sales</a>
+                    </div>
+                </div>
+                <div class="cta-visual">
+                    <div class="cta-stats">
+                        <div class="cta-stat">
+                            <span class="cta-stat-num">14</span>
+                            <span class="cta-stat-label">Day Free Trial</span>
+                        </div>
+                        <div class="cta-stat">
+                            <span class="cta-stat-num">0</span>
+                            <span class="cta-stat-label">Credit Card Needed</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+</main>
+</body>
+</html>

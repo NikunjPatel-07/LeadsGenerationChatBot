@@ -1,0 +1,255 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Admin Dashboard - LeadsGuru</title>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="/css/admin.css">
+</head>
+<body class="admin-body">
+    <aside class="admin-sidebar">
+        <div class="sidebar-brand">
+            <span>🚀</span>
+            <span>LeadsGuru</span>
+        </div>
+        <nav class="sidebar-nav">
+            <a href="#dashboard" class="sidebar-link active" data-section="dashboard">
+                <span>📊</span> Dashboard
+            </a>
+            <a href="#leads" class="sidebar-link" data-section="leads">
+                <span>🎯</span> Leads
+            </a>
+            <a href="#users" class="sidebar-link" data-section="users">
+                <span>👥</span> Users
+            </a>
+            <a href="#faqs" class="sidebar-link" data-section="faqs">
+                <span>❓</span> FAQs
+            </a>
+            <a href="#contacts" class="sidebar-link" data-section="contacts">
+                <span>✉️</span> Messages
+            </a>
+            <a href="#chats" class="sidebar-link" data-section="chats">
+                <span>💬</span> Chat Sessions
+            </a>
+        </nav>
+        <div class="sidebar-footer">
+            <a href="/" class="sidebar-link">
+                <span>🏠</span> Back to Site
+            </a>
+            <a href="#" class="sidebar-link" id="adminLogout">
+                <span>🚪</span> Logout
+            </a>
+        </div>
+    </aside>
+
+    <main class="admin-main">
+        <header class="admin-header">
+            <h1>Dashboard</h1>
+            <div class="admin-actions">
+                <span class="admin-user">👤 Admin</span>
+            </div>
+        </header>
+
+        <div class="admin-content">
+            <!-- Dashboard Stats -->
+            <div class="stats-grid" id="dashboardSection">
+                <div class="stat-card">
+                    <div class="stat-icon">👥</div>
+                    <div class="stat-info">
+                        <span class="stat-value" id="statUsers">0</span>
+                        <span class="stat-label">Total Users</span>
+                    </div>
+                </div>
+                <div class="stat-card">
+                    <div class="stat-icon">🎯</div>
+                    <div class="stat-info">
+                        <span class="stat-value" id="statLeads">0</span>
+                        <span class="stat-label">Total Leads</span>
+                    </div>
+                </div>
+                <div class="stat-card">
+                    <div class="stat-icon">💬</div>
+                    <div class="stat-info">
+                        <span class="stat-value" id="statSessions">0</span>
+                        <span class="stat-label">Chat Sessions</span>
+                    </div>
+                </div>
+                <div class="stat-card">
+                    <div class="stat-icon">📨</div>
+                    <div class="stat-info">
+                        <span class="stat-value" id="statMessages">0</span>
+                        <span class="stat-label">Messages</span>
+                    </div>
+                </div>
+                <div class="stat-card">
+                    <div class="stat-icon">📈</div>
+                    <div class="stat-info">
+                        <span class="stat-value" id="statTodayLeads">0</span>
+                        <span class="stat-label">Leads Today</span>
+                    </div>
+                </div>
+                <div class="stat-card">
+                    <div class="stat-icon">🔄</div>
+                    <div class="stat-info">
+                        <span class="stat-value" id="statConversion">0%</span>
+                        <span class="stat-label">Conversion Rate</span>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Leads Table -->
+            <div class="admin-table-section hidden" id="leadsSection">
+                <div class="section-header-bar">
+                    <h2>Leads</h2>
+                    <button class="btn btn-primary" onclick="exportLeads()">Export CSV</button>
+                </div>
+                <div class="table-wrapper">
+                    <table class="admin-table" id="leadsTable">
+                        <thead>
+                            <tr>
+                                <th>Name</th>
+                                <th>Email</th>
+                                <th>Phone</th>
+                                <th>Source</th>
+                                <th>Status</th>
+                                <th>Date</th>
+                                <th>Actions</th>
+                            </tr>
+                        </thead>
+                        <tbody></tbody>
+                    </table>
+                </div>
+            </div>
+
+            <!-- Users Table -->
+            <div class="admin-table-section hidden" id="usersSection">
+                <div class="section-header-bar">
+                    <h2>Users</h2>
+                </div>
+                <div class="table-wrapper">
+                    <table class="admin-table" id="usersTable">
+                        <thead>
+                            <tr>
+                                <th>Name</th>
+                                <th>Email</th>
+                                <th>Role</th>
+                                <th>Status</th>
+                                <th>Joined</th>
+                            </tr>
+                        </thead>
+                        <tbody></tbody>
+                    </table>
+                </div>
+            </div>
+
+            <!-- FAQs Management -->
+            <div class="admin-table-section hidden" id="faqsSection">
+                <div class="section-header-bar">
+                    <h2>FAQs</h2>
+                    <button class="btn btn-primary" onclick="showFaqForm()">+ Add FAQ</button>
+                </div>
+                <div class="table-wrapper">
+                    <table class="admin-table" id="faqsTable">
+                        <thead>
+                            <tr>
+                                <th>Question</th>
+                                <th>Category</th>
+                                <th>Order</th>
+                                <th>Status</th>
+                                <th>Views</th>
+                                <th>Actions</th>
+                            </tr>
+                        </thead>
+                        <tbody></tbody>
+                    </table>
+                </div>
+            </div>
+
+            <!-- Contact Messages -->
+            <div class="admin-table-section hidden" id="contactsSection">
+                <div class="section-header-bar">
+                    <h2>Contact Messages</h2>
+                </div>
+                <div class="table-wrapper">
+                    <table class="admin-table" id="contactsTable">
+                        <thead>
+                            <tr>
+                                <th>Name</th>
+                                <th>Email</th>
+                                <th>Subject</th>
+                                <th>Status</th>
+                                <th>Date</th>
+                            </tr>
+                        </thead>
+                        <tbody></tbody>
+                    </table>
+                </div>
+            </div>
+
+            <!-- Chat Sessions -->
+            <div class="admin-table-section hidden" id="chatsSection">
+                <div class="section-header-bar">
+                    <h2>Chat Sessions</h2>
+                </div>
+                <div class="table-wrapper">
+                    <table class="admin-table" id="chatsTable">
+                        <thead>
+                            <tr>
+                                <th>Session ID</th>
+                                <th>IP Address</th>
+                                <th>Messages</th>
+                                <th>Active</th>
+                                <th>Created</th>
+                            </tr>
+                        </thead>
+                        <tbody></tbody>
+                    </table>
+                </div>
+            </div>
+        </div>
+    </main>
+
+    <!-- FAQ Modal -->
+    <div class="modal hidden" id="faqModal">
+        <div class="modal-content">
+            <div class="modal-header">
+                <h3 id="faqModalTitle">Add FAQ</h3>
+                <button class="modal-close" onclick="closeFaqModal()">×</button>
+            </div>
+            <form id="faqForm">
+                <input type="hidden" id="faqId">
+                <div class="form-group">
+                    <label>Question</label>
+                    <input type="text" id="faqQuestion" required>
+                </div>
+                <div class="form-group">
+                    <label>Answer</label>
+                    <textarea id="faqAnswer" rows="4" required></textarea>
+                </div>
+                <div class="form-group">
+                    <label>Category</label>
+                    <input type="text" id="faqCategory" required>
+                </div>
+                <div class="form-group">
+                    <label>Tags (comma separated)</label>
+                    <input type="text" id="faqTags">
+                </div>
+                <div class="form-group">
+                    <label>Display Order</label>
+                    <input type="number" id="faqOrder" value="0">
+                </div>
+                <div class="form-group">
+                    <label class="checkbox-label">
+                        <input type="checkbox" id="faqActive" checked>
+                        <span>Active</span>
+                    </label>
+                </div>
+                <button type="submit" class="btn btn-primary">Save FAQ</button>
+            </form>
+        </div>
+    </div>
+
+    <script src="/js/admin.js"></script>
+</body>
+</html>

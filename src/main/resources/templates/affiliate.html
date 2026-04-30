@@ -1,0 +1,155 @@
+<!DOCTYPE html>
+<html xmlns:th="http://www.thymeleaf.org" th:replace="~{fragments/layout :: layout(~{::title}, ~{::main})}">
+<head><title>Affiliate</title></head>
+<body>
+<main>
+    <section class="page-hero affiliate-hero">
+        <div class="container">
+            <div class="affiliate-hero-content">
+                <span class="affiliate-badge">💰 40% Recurring Commission</span>
+                <h1>Join the <span class="gradient-text">Highest-Paying</span> Affiliate Program</h1>
+                <p>Promote tools you believe in and earn passive income for life. Our affiliates average $4,200/month in recurring commissions.</p>
+                <div class="affiliate-cta">
+                    <a href="/register" class="btn btn-primary btn-lg">Become an Affiliate</a>
+                    <a href="#how-it-works" class="btn btn-outline btn-lg">How It Works</a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="affiliate-stats">
+        <div class="container">
+            <div class="stats-row">
+                <div class="aff-stat">
+                    <span class="aff-stat-num">40%</span>
+                    <span class="aff-stat-label">Recurring Commission</span>
+                </div>
+                <div class="aff-stat">
+                    <span class="aff-stat-num">$4,200</span>
+                    <span class="aff-stat-label">Avg. Monthly Earnings</span>
+                </div>
+                <div class="aff-stat">
+                    <span class="aff-stat-num">$2.4M</span>
+                    <span class="aff-stat-label">Total Payouts</span>
+                </div>
+                <div class="aff-stat">
+                    <span class="aff-stat-num">90</span>
+                    <span class="aff-stat-label">Day Cookie Duration</span>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="affiliate-how" id="how-it-works">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-tag">Simple Process</span>
+                <h2 class="section-title">How Affiliate Marketing <span class="gradient-text">Works</span></h2>
+            </div>
+            <div class="aff-steps">
+                <div class="aff-step">
+                    <div class="aff-step-num">1</div>
+                    <div class="aff-step-icon">📝</div>
+                    <h3>Sign Up Free</h3>
+                    <p>Create your affiliate account in 2 minutes. No approval process, no minimum requirements.</p>
+                </div>
+                <div class="aff-step">
+                    <div class="aff-step-num">2</div>
+                    <div class="aff-step-icon">🔗</div>
+                    <h3>Share Your Link</h3>
+                    <p>Get your unique affiliate link and share it on your blog, social media, email list, or anywhere.</p>
+                </div>
+                <div class="aff-step">
+                    <div class="aff-step-num">3</div>
+                    <div class="aff-step-icon">💵</div>
+                    <h3>Earn Commissions</h3>
+                    <p>Earn 40% recurring commission for every customer you refer. Get paid monthly, for life.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="affiliate-commission">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-tag">Earnings Calculator</span>
+                <h2 class="section-title">See How Much You Could <span class="gradient-text">Earn</span></h2>
+            </div>
+            <div class="commission-table">
+                <div class="comm-row comm-header">
+                    <span>Plan</span>
+                    <span>Monthly Price</span>
+                    <span>Your Commission (40%)</span>
+                    <span>10 Referrals/Month</span>
+                </div>
+                <div class="comm-row">
+                    <span>Starter</span>
+                    <span>$29</span>
+                    <span class="highlight">$11.60/mo</span>
+                    <span class="highlight">$116/mo</span>
+                </div>
+                <div class="comm-row">
+                    <span>Pro</span>
+                    <span>$79</span>
+                    <span class="highlight">$31.60/mo</span>
+                    <span class="highlight">$316/mo</span>
+                </div>
+                <div class="comm-row">
+                    <span>Elite</span>
+                    <span>$199</span>
+                    <span class="highlight">$79.60/mo</span>
+                    <span class="highlight">$796/mo</span>
+                </div>
+            </div>
+            <div class="commission-note">
+                <p>💡 <strong>Pro Tip:</strong> After 12 months with just 10 Pro referrals, you'd be earning <strong>$3,792/month</strong> in passive income — and it keeps growing!</p>
+            </div>
+        </div>
+    </section>
+
+    <section class="affiliate-faq">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-tag">Affiliate FAQ</span>
+                <h2 class="section-title">Common Affiliate <span class="gradient-text">Questions</span></h2>
+            </div>
+            <div class="faq-accordion">
+                <div class="faq-item">
+                    <button class="faq-question" onclick="toggleFaq(this)">
+                        <span>How and when do I get paid?</span>
+                        <span class="faq-icon">+</span>
+                    </button>
+                    <div class="faq-answer"><p>We pay affiliates via PayPal or bank transfer on the 1st of every month. Minimum payout is $50. All commissions are verified after a 30-day holding period to account for refunds.</p></div>
+                </div>
+                <div class="faq-item">
+                    <button class="faq-question" onclick="toggleFaq(this)">
+                        <span>Is there a limit to how much I can earn?</span>
+                        <span class="faq-icon">+</span>
+                    </button>
+                    <div class="faq-answer"><p>No limits whatsoever! Our top affiliate earned $47,000 in a single month. The more you promote, the more you earn. There's no cap on referrals or commissions.</p></div>
+                </div>
+                <div class="faq-item">
+                    <button class="faq-question" onclick="toggleFaq(this)">
+                        <span>What marketing materials do you provide?</span>
+                        <span class="faq-icon">+</span>
+                    </button>
+                    <div class="faq-answer"><p>We provide banners, email swipes, social media graphics, video content, case studies, and a complete affiliate resource center. Plus, our team is available to help you strategize.</p></div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="cta-section">
+        <div class="container">
+            <div class="cta-card">
+                <div class="cta-content">
+                    <h2>Start Earning Today</h2>
+                    <p>Join our affiliate program and turn your audience into a revenue stream. It's free to join and takes less than 2 minutes.</p>
+                    <a href="/register" class="btn btn-white btn-lg">Join Affiliate Program</a>
+                </div>
+            </div>
+        </div>
+    </section>
+</main>
+</body>
+</html>
