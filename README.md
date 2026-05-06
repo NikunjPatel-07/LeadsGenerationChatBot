@@ -116,7 +116,7 @@ docker run -p 8080:8080 \
 
 ## Default Credentials
 
-- **Admin**: admin@leadsguru.com / admin123
+- **Admin**: admin@gmail.com / admin123
 - Change immediately after first login!
 
 ## License
